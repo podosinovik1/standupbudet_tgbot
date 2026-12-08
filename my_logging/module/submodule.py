@@ -8,7 +8,3 @@ def subfunc():
         res = 1/0
     except ZeroDivisionError as zde:
         log.error('%s', zde)
-
-
-def to_test_push():
-    pass

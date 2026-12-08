@@ -7,6 +7,7 @@ import module
 def logging_setup(root_log_name='app', error_log_file_name=None):
     """Функция для конфигурации логгера"""
     # Общая конфигурация логгера
+    # TODO
     ## Устанавливаем имя root-логгера
     log = logging.getLogger(root_log_name)
     ## Уровень DEBUG по умолчанию
