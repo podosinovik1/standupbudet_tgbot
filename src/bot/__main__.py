@@ -26,4 +26,7 @@ async def main() -> None:
         await logger.ainfo("Bot stopped")
 
 
-asyncio.run(main())
+try:
+    asyncio.run(main())
+except KeyboardInterrupt:
+    pass
